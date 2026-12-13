@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a658f5e_a4f52364",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-13T03:18:08Z",
+      "side": 1,
+      "message": "Before:\n* Try to enroll FP\n* If lucky, works\n* If unlucky and \"failed to read\" 3 times it hung\n* Unlock sometimes spotty.\n\nNow:\n* No more random \"failed reads\"\n* Enrollment and unlock works every time",
+      "revId": "fae3aca82abab9788a63e2cf2ef198631f5f39ce",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
