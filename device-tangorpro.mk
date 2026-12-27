@@ -57,6 +57,9 @@ PRODUCT_PACKAGES += \
     TitanSettingsProviderOverlay \
     TitanSysuiConfigOverlay
 
+PRODUCT_PACKAGES += \
+    SystemUIOverlayProductTangorpro
+
 # Preinstalled packages
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/sysconfig/preinstalled-packages-prebuilt-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-prebuilt-product.xml \
